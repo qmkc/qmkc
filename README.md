@@ -1,8 +1,7 @@
 ## 👨🏻‍💻 About me
 
-- [Github](https://github.com/a3510377)
-- 🔭 I’m currently learning `Basic Electricity` school...
-- 💼 student? (third grade vocational college electronics department)
+- [Github](https://github.com/qmkc)
+- 🎓 Sophomore, Department of Information Management @ National Formosa University (NFU)
 
 ## 🛠 Tech Stack
 <!-- 
@@ -100,9 +99,9 @@
 
 <p align="center">
   <br />
-  <!-- <img src="https://github-readme-stats.vercel.app/api?username=a3510377&show_icons=true&theme=radical" />
+  <!-- <img src="https://github-readme-stats.vercel.app/api?username=qmkc&show_icons=true&theme=radical" />
   <br/> -->
-<!--   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=a3510377&layout=compact&theme=radical&locale=cn" />
+<!--   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=qmkc&layout=compact&theme=radical&locale=cn" />
   <br /> -->
   <img src="./profile/top-langs.svg" />
   <br />
