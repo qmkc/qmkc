@@ -17,7 +17,7 @@ jobs:
       - uses: actions/checkout@v7
 
       - name: Generate language card
-        uses: qmkc/github-stats@main
+        uses: qmkc/true-stats@main
         with:
           card: top-langs
           options: username=${{ github.repository_owner }}&langs_count=0&min_percent=1&theme=radical&locale=zh_TW
@@ -25,7 +25,7 @@ jobs:
           token: ${{ secrets.TOKEN }}
 
       - name: Generate stats card
-        uses: qmkc/github-stats@main
+        uses: qmkc/true-stats@main
         with:
           card: stats
           options: username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&theme=radical&locale=zh_TW
