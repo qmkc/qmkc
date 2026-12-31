@@ -103,6 +103,8 @@
   <br/> -->
 <!--   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=qmkc&layout=compact&theme=radical&locale=cn" />
   <br /> -->
+  <img src="./profile/stats.svg" />
+  <br />
   <img src="./profile/top-langs.svg" />
   <br />
 </p>

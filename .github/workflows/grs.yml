@@ -2,21 +2,34 @@ name: Update README cards
 
 on:
   schedule:
-    - cron: "0 3 * * *"
+    # Monday and Thursday at 03:00 UTC. Keep runs under a week apart:
+    # GitHub drops a cache that was not used for 7 days.
+    - cron: "0 3 * * 1,4"
   workflow_dispatch:
+
+permissions:
+  contents: write
 
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
-      - name: Generate stats card
-        uses: readme-tools/github-readme-stats-action@v1
+      - name: Generate language card
+        uses: qmkc/github-stats@main
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&hide=C,Makefile,Html,Assembly&langs_count=8&theme=radical&locale=cn
+          options: username=${{ github.repository_owner }}&langs_count=0&min_percent=1&theme=radical&locale=zh_TW
           path: profile/top-langs.svg
+          token: ${{ secrets.TOKEN }}
+
+      - name: Generate stats card
+        uses: qmkc/github-stats@main
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&theme=radical&locale=zh_TW
+          path: profile/stats.svg
           token: ${{ secrets.TOKEN }}
 
       - name: Commit cards
