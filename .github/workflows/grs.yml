@@ -20,7 +20,7 @@ jobs:
         uses: qmkc/true-stats@v1
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&langs_count=0&min_percent=1&theme=radical
+          options: username=${{ github.repository_owner }}&langs_count=0&min_percent=1&stats_format=lines&theme=radical
           path: profile/top-langs.svg
           token: ${{ secrets.TOKEN }}
 
